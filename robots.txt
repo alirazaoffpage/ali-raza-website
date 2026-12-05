@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alirazaoffpage.github.io/ali-raza-website/sitemap.xml
